@@ -1180,6 +1180,7 @@
 | None | 空舟自许 | https://www.kzzxisgod.top | 编程; Linux; 软件; 深度学习 |
 | None | 影集·定格万物 | https://lookpx.com/ | 摄影; 生活; 旅行 |
 | None | 维奥洛的航行日志 | https://vioulo.com/ | 编程; AI; 阅读; 随笔 |
+| None | bliess的日记 | https://qxkk.dpdns.org/ | 编程; AI; 阅读; 随笔 |
 
 ### 疑似失效
 
